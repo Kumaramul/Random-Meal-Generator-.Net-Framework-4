@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workspace\\dotnetprojects\\MealGenerator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|MealGenerator||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|d:\\workspace\\dotnetprojects\\mealgenerator\\mealgenerator\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|solutionrelative:mealgenerator\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|d:\\workspace\\dotnetprojects\\mealgenerator\\mealgenerator\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|solutionrelative:mealgenerator\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|d:\\workspace\\dotnetprojects\\mealgenerator\\mealgenerator\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|solutionrelative:mealgenerator\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|d:\\workspace\\dotnetprojects\\mealgenerator\\mealgenerator\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|solutionrelative:mealgenerator\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|d:\\workspace\\dotnetprojects\\mealgenerator\\mealgenerator\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|solutionrelative:mealgenerator\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0539D8BD-637F-4AA6-AE42-3B1FB7CB7E36}|MealGenerator\\MealGenerator.csproj|d:\\workspace\\dotnetprojects\\mealgenerator\\mealgenerator\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|909d16b3-c8e8-43d1-a2b8-26ea0d4b6b57"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "MealGenerator\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "MealGenerator\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:49:02.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MealGenerator",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\MealGenerator.csproj",
+              "RelativeDocumentMoniker": "MealGenerator\\MealGenerator.csproj",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\MealGenerator.csproj*",
+              "RelativeToolTip": "MealGenerator\\MealGenerator.csproj*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-03T02:46:47.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "MealGenerator\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "MealGenerator\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwC8AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:44:33.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "MealGenerator\\Site.Master.designer.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\Site.Master.designer.cs",
+              "RelativeToolTip": "MealGenerator\\Site.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:44:29.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\Site.Master.cs",
+              "RelativeDocumentMoniker": "MealGenerator\\Site.Master.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\Site.Master.cs",
+              "RelativeToolTip": "MealGenerator\\Site.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:44:28.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "MealGenerator\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\MealGenerator\\MealGenerator\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "MealGenerator\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T02:44:17.142Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

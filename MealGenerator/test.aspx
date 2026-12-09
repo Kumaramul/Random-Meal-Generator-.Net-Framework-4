@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="test.aspx.cs" Inherits="MealGenerator.test" %>
+﻿%@ Page Language="C#" AutoEventWireup="true" CodeBehind="test.aspx.cs" Inherits="MealGenerator.test" %>
 
 <!DOCTYPE html>
 
